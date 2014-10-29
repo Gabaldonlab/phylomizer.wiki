@@ -9,6 +9,17 @@ Welcome to our wiki page where we have explained the main parts of our pipeline 
 [Phylogenetic Tree Reconstruction](trees/)
 
 
+## Supported programs.
+### Homology search.
+* Legacy BLAST: [FTP](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/release/LATEST/) [+info at NCBI](http://blast.ncbi.nlm.nih.gov/Blast.cgi/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
+
+* BLAST+: [FTP](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) [official BLAST webpage at NCBI](http://blast.ncbi.nlm.nih.gov/Blast.cgi)
+
+Additional information about how to install both suites can be found at this wiki page.
+[Legacy BLAST](http://wiki.christophchamp.com/index.php/BLAST) - [BLAST+](http://wiki.christophchamp.com/index.php/BLAST%2B)
+
+
+
 
 
 ## Dependencies
