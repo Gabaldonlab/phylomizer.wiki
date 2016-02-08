@@ -2,6 +2,23 @@
 
 Welcome to our wiki page where we have explained the main parts of our pipeline as well as the configuration of each part.
 
+## Homology Search.
+
+## Multiple Sequence Alignment Reconstruction.
+
+#### Single aligments.
+
+#### Meta-Alignments.
+
+#### Alignments trimming.
+
+## Phylogenetic Tree Reconstruction.
+
+#### Evolutionary model selection.
+
+## External Programs.
+
+
 [Homology Search](homology/)
 
 [Multiple Sequence Alignment](alignments/)
